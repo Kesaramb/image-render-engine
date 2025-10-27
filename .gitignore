@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+rendered_output/*.png
+.DS_Store
+*.pyc
+.env
+
+# Test outputs
+test_output_*.png
+example*.png
+demo_*.png
+*_output.png
+
+# Railway
+.railway/
+
+# Temp assets (generated at runtime)
+assets/temp/*
+!assets/temp/.gitkeep
+temp_images_metadata.json

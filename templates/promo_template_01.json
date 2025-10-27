@@ -1,0 +1,25 @@
+{
+  "template_id": "promo_template_01",
+  "canvas_size": [1280, 720],
+  "background": "assets/bg.png",
+  "layers": [
+    {
+      "name": "hero_image",
+      "position": [60, 100],
+      "size": [600, 400],
+      "default_image": "assets/default_hero.jpg"
+    },
+    {
+      "name": "logo",
+      "position": [30, 30],
+      "size": [160, 80],
+      "default_image": "assets/default_logo.png"
+    },
+    {
+      "name": "product",
+      "position": [800, 200],
+      "size": [400, 400],
+      "default_image": "assets/default_product.png"
+    }
+  ]
+}

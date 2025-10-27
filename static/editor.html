@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ImageLayerRender - Template Editor</title>
+    <link rel="stylesheet" href="/static/editor.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>ImageLayerRender</h1>
+            <p>Visual Template Editor</p>
+        </header>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Left Sidebar - Templates List -->
+            <aside class="sidebar left">
+                <h2>Templates</h2>
+                <button id="newTemplateBtn" class="btn btn-primary">+ New Template</button>
+                <div id="templatesList" class="templates-list">
+                    <!-- Templates will be loaded here -->
+                </div>
+            </aside>
+
+            <!-- Center - Canvas Editor -->
+            <main class="editor-canvas">
+                <div class="canvas-toolbar">
+                    <input type="text" id="templateId" placeholder="Template ID" class="input">
+                    <label>Canvas Width: <input type="number" id="canvasWidth" value="1280" class="input-small"></label>
+                    <label>Canvas Height: <input type="number" id="canvasHeight" value="720" class="input-small"></label>
+                    <button id="saveTemplateBtn" class="btn btn-success">Save Template</button>
+                    <button id="renderPreviewBtn" class="btn btn-info">Render Preview</button>
+                </div>
+
+                <div class="canvas-container">
+                    <div id="canvas" class="canvas">
+                        <!-- Layers will be rendered here -->
+                    </div>
+                </div>
+
+                <div class="layers-panel">
+                    <h3>Layers</h3>
+                    <button id="addLayerBtn" class="btn btn-secondary">+ Add Layer</button>
+                    <div id="layersList" class="layers-list">
+                        <!-- Layers will be listed here -->
+                    </div>
+                </div>
+            </main>
+
+            <!-- Right Sidebar - Properties -->
+            <aside class="sidebar right">
+                <h2>Properties</h2>
+                <div id="propertiesPanel" class="properties-panel">
+                    <p class="hint">Select a layer to edit its properties</p>
+                </div>
+
+                <h2>Assets</h2>
+                <div class="assets-panel">
+                    <input type="file" id="assetUpload" accept="image/*" style="display:none">
+                    <button id="uploadAssetBtn" class="btn btn-secondary">Upload Image</button>
+                    <div id="assetsList" class="assets-list">
+                        <!-- Assets will be loaded here -->
+                    </div>
+                </div>
+            </aside>
+        </div>
+
+        <!-- Preview Modal -->
+        <div id="previewModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2>Rendered Preview</h2>
+                <img id="previewImage" src="" alt="Preview">
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/editor.js"></script>
+</body>
+</html>

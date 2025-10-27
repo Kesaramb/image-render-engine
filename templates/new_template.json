@@ -1,0 +1,34 @@
+{
+  "template_id": "new_template",
+  "canvas_size": [
+    1280,
+    720
+  ],
+  "background": "assets/bg.png",
+  "layers": [
+    {
+      "name": "layer_1",
+      "position": [
+        737,
+        174
+      ],
+      "size": [
+        300,
+        300
+      ],
+      "default_image": "assets/ta.png"
+    },
+    {
+      "name": "layer_2",
+      "position": [
+        237,
+        415
+      ],
+      "size": [
+        800,
+        200
+      ],
+      "default_image": "assets/logo.jpg"
+    }
+  ]
+}

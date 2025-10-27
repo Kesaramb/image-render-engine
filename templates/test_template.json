@@ -1,0 +1,22 @@
+{
+  "template_id": "test_template",
+  "canvas_size": [
+    800,
+    600
+  ],
+  "background": "assets/bg.png",
+  "layers": [
+    {
+      "name": "test_layer",
+      "position": [
+        100,
+        100
+      ],
+      "size": [
+        300,
+        200
+      ],
+      "default_image": "assets/default_hero.jpg"
+    }
+  ]
+}

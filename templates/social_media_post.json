@@ -1,0 +1,19 @@
+{
+  "template_id": "social_media_post",
+  "canvas_size": [1080, 1080],
+  "background": "assets/bg.png",
+  "layers": [
+    {
+      "name": "profile_image",
+      "position": [40, 40],
+      "size": [200, 200],
+      "default_image": "assets/default_logo.png"
+    },
+    {
+      "name": "main_content",
+      "position": [290, 290],
+      "size": [500, 500],
+      "default_image": "assets/default_hero.jpg"
+    }
+  ]
+}
